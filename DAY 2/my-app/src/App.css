@@ -1,0 +1,28 @@
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+}
+
+.app-content {
+  flex: 1;
+  min-width: 0;
+  padding: 20px;
+}
+
+.product-cart {
+  width: 260px;
+  max-width: 100%;
+  margin: 16px auto;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.product-cart img {
+  max-width: 100%;
+}

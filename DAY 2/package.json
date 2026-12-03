@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.9",
+    "axios": "^1.21.1",
+    "helmet": "^8.3.0",
+    "react-hook-form": "^7.92.0",
+    "zod": "^4.6.7"
+  }
+}

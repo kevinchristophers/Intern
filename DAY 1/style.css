@@ -1,0 +1,209 @@
+/* Basic Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+
+/* Navigation Bar */
+
+header {
+    background-color: #172554;
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+
+/* Home Section */
+
+.home {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 80px 10%;
+    min-height: 450px;
+    background-color: #dbeafe;
+}
+
+.home-content h3 {
+    font-size: 22px;
+}
+
+.home-content h1 {
+    font-size: 45px;
+    color: #172554;
+    margin: 10px 0;
+}
+
+.home-content h2 {
+    font-size: 25px;
+    color: #2563eb;
+}
+
+.home-content p {
+    margin: 20px 0;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #172554;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #2563eb;
+}
+
+
+/* Profile Image */
+
+.profile img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 5px solid #172554;
+    object-fit: cover;
+}
+
+
+/* Common Sections */
+
+.section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 30px;
+    color: #172554;
+    margin-bottom: 30px;
+}
+
+.section p {
+    line-height: 1.7;
+}
+
+
+/* Cards */
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 700px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.card h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+
+/* Skills */
+
+.skills-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-list span {
+    background-color: #172554;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 20px;
+}
+
+.skills-list span:hover {
+    background-color: #2563eb;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .home-content h1 {
+        font-size: 35px;
+    }
+
+    .profile img {
+        width: 180px;
+        height: 180px;
+    }
+
+}
