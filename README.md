@@ -1,6 +1,6 @@
-# 5-Day Internship Progress
+# Full-Stack Internship Progress
 
-This repository contains the projects and exercises completed during a 5-day full-stack web development internship.
+This repository contains the projects and exercises completed during the full-stack web development internship.
 
 ---
 
@@ -32,3 +32,17 @@ This repository contains the projects and exercises completed during a 5-day ful
   - User model (`models/userModel.js`) and user routes (`routes/userRoutes.js`).
   - Cloudinary integration (`config/cloudinary.js`) for media/file storage.
   - Middleware for file uploads (`middleware/upload.js`), role checking (`middleware/checkRole.js`), and logging (`middleware/logger.js`).
+
+## Day 11: REST API Testing, Jest + Supertest & Security Audit
+- **`DAY 11/backend/`**: Practiced ESM Jest unit and REST API endpoint testing:
+  - Unit tests for ES Module helpers (`math.js`, `math.test.js`).
+  - Built CRUD REST API endpoints (`GET`, `POST`, `PUT`, `DELETE`) in `Routes/collegeRoutes.js` with validation and ID lookup helpers, along with 7 automated HTTP integration tests in `Test/college.test.js`.
+  - Route scaffolding in `Routes/studentRoutes.js` and `Routes/authRoutes.js`, plus Express server setup (`Server.js`) and `Test/student.test.js`.
+- **`DAY 11/PulseWorks/`**: Completed API testing and security auditing on the PulseWorks full-stack workspace:
+  - Installed `jest` and `supertest` and configured ESM Jest testing in `PulseWorks/backend/package.json`.
+  - Created `PulseWorks/backend/tests/api.test.js` with 16 passing tests covering valid and invalid requests for:
+    - **Register API** (`POST /api/auth/register`)
+    - **Login API** (`POST /api/auth/login`)
+    - **Dashboard API** (`GET /api/tasks/stats`)
+    - **Activity / Analytics Feed API** (`GET /api/tasks/activity`)
+  - Ran `npm audit` and `npm audit fix` in `PulseWorks/backend/`: identified `minimatch` (`7.0.0 - 11.0.7`) and `glob` (`<=14.0.5`) moderate severity vulnerabilities in dev dependencies (`nodemon` and `jest`), applied non-breaking updates via `npm audit fix`, and verified `0` vulnerabilities in production dependencies via `npm audit --omit=dev`.
